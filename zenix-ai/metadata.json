@@ -1,0 +1,8 @@
+{
+  "name": "Zenix AI",
+  "description": "An all-in-one AI study companion featuring a dedicated tutor, internet-powered search, translation, and audio transcription tools.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
